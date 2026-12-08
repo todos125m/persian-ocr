@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+# files made by running the demo on the samples
+sample_page.txt
+sample_scan.txt
+ocr_output/
+# local environments and downloaded models
+venv*/
+tessdata/
+easyocr_models/
+paddle_cache/

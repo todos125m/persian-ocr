@@ -1,0 +1,7 @@
+torch
+numpy
+opencv-python-headless
+pillow
+pymupdf
+arabic-reshaper
+python-bidi
